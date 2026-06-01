@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover Letter – Bhikadiya Om</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --ink: #0f0e0c;
+            --paper: #f5f1eb;
+            --accent: #c0392b;
+            --muted: #6b6560;
+            --rule: #d6cfc6;
+        }
+
+        @media print {
+            body {
+                background: white !important;
+            }
+
+            .page {
+                box-shadow: none !important;
+                border-radius: 0 !important;
+            }
+        }
+
+        body {
+            background: #e8e3db;
+            font-family: 'DM Sans', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 40px 16px;
+        }
+
+        .page {
+            background: var(--paper);
+            width: 100%;
+            max-width: 760px;
+            padding: 64px 72px;
+            box-shadow: 0 4px 40px rgba(0, 0, 0, 0.13);
+            border-radius: 2px;
+            position: relative;
+            overflow: hidden;
+            animation: fadeUp 0.6s ease both;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Decorative left stripe */
+        .page::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 5px;
+            background: var(--accent);
+        }
+
+        /* Subtle corner mark */
+        .page::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 56px;
+            height: 56px;
+            background: var(--accent);
+            clip-path: polygon(100% 0, 0 0, 100% 100%);
+            opacity: 0.08;
+        }
+
+        /* ── HEADER ── */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 44px;
+            padding-bottom: 28px;
+            border-bottom: 1.5px solid var(--rule);
+        }
+
+        .name-block h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.15rem;
+            font-weight: 600;
+            color: var(--ink);
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+
+        .name-block .role {
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-top: 6px;
+        }
+
+        .contact-block {
+            text-align: right;
+            font-size: 0.78rem;
+            color: var(--muted);
+            line-height: 1.9;
+            font-weight: 300;
+        }
+
+        .contact-block a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .contact-block a:hover {
+            color: var(--accent);
+        }
+
+        /* ── DATE + SALUTATION ── */
+        .meta {
+            margin-bottom: 28px;
+        }
+
+        .meta .date {
+            font-size: 0.78rem;
+            color: var(--muted);
+            font-weight: 300;
+            margin-bottom: 22px;
+        }
+
+        .meta .salutation {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.05rem;
+            color: var(--ink);
+        }
+
+        /* ── BODY ── */
+        .body-text p {
+            font-size: 0.92rem;
+            line-height: 1.85;
+            color: #2e2c29;
+            font-weight: 300;
+            margin-bottom: 18px;
+        }
+
+        .body-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        .body-text strong {
+            font-weight: 500;
+            color: var(--ink);
+        }
+
+        /* ── SKILLS STRIP ── */
+        .skills-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 28px 0;
+            padding: 20px 22px;
+            background: rgba(192, 57, 43, 0.05);
+            border-left: 3px solid var(--accent);
+            border-radius: 0 3px 3px 0;
+        }
+
+        .skill-tag {
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(192, 57, 43, 0.08);
+            padding: 4px 11px;
+            border-radius: 2px;
+        }
+
+        /* ── CLOSING ── */
+        .closing {
+            margin-top: 32px;
+            padding-top: 28px;
+            border-top: 1.5px solid var(--rule);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .closing-words {
+            font-size: 0.88rem;
+            line-height: 1.7;
+            color: #2e2c29;
+            font-weight: 300;
+        }
+
+        .sig {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--ink);
+            text-align: right;
+            line-height: 1;
+        }
+
+        .sig span {
+            display: block;
+            font-size: 0.72rem;
+            font-family: 'DM Sans', sans-serif;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--muted);
+            font-weight: 400;
+            margin-top: 6px;
+        }
+
+        @media (max-width: 580px) {
+            .page {
+                padding: 40px 28px;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .contact-block {
+                text-align: left;
+            }
+
+            .closing {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .sig {
+                text-align: left;
+            }
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        @media print {
+
+            html,
+            body {
+                width: 210mm;
+                height: 297mm;
+                margin: 0 !important;
+                padding: 0 !important;
+                background: white;
+            }
+
+            body {
+                display: block;
+            }
+
+            .page {
+                width: 100%;
+                max-width: 100%;
+                min-height: 100vh;
+                margin: 0;
+                padding: 40px 55px;
+                box-shadow: none;
+                border-radius: 0;
+                page-break-after: avoid;
+            }
+
+            button {
+                display: none;
+            }
+        }
+
+        .skill-tag {
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent);
+
+            background: rgba(192, 57, 43, 0.08);
+
+            padding: 4px 11px;
+            border-radius: 2px;
+
+            /* ADD THESE */
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        * {
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        } 
+    </style>
+</head>
+
+<body>
+    <div class="page">
+
+        <header>
+            <div class="name-block">
+                <h1>Om Bhikadiya</h1>
+                <div class="role">Full-Stack Developer &amp; AI Enthusiast</div>
+            </div>
+            <div class="contact-block">
+                <a href="mailto:bhikadiyaom90@gmail.com">bhikadiyaom90@gmail.com</a><br>
+                +91 90674 73721<br>
+                Ahmedabad, Gujarat<br>
+                <a href="https://github.com/bhikadiyaom" target="_blank">github.com/bhikadiyaom</a>
+            </div>
+        </header>
+
+        <div class="meta">
+            <div class="salutation">Dear Hiring Manager,</div>
+        </div>
+
+        <div class="body-text">
+            <p>
+                I am a 3rd-year Computer Engineering student at <strong>L.J. University, Ahmedabad</strong>, pursuing
+                B.Tech in AI with Data Science, with a strong passion for building full-stack web applications and
+                intelligent systems. With hands-on internship experience and a growing portfolio of real-world projects,
+                I am eager to contribute meaningfully to a forward-thinking team.
+            </p>
+            <p>
+                During my internship at <strong>WeeTech Institute</strong>, I developed responsive UIs using HTML, CSS,
+                and JavaScript, supported backend functionality with PHP and MySQL, and collaborated in Agile workflows.
+                Earlier, at <strong>Cuelix Infotech</strong>, I designed authentication modules, built CRUD systems, and
+                worked with RESTful API integrations — giving me solid grounding across the full development lifecycle.
+            </p>
+            <p>
+                Beyond internships, I've independently built projects that reflect my breadth of interest: an
+                <strong>AI-Powered Fake News Detector</strong> achieving 92.8% classification accuracy with Scikit-learn
+                and Django; an <strong>E-Commerce Backend</strong> using a microservices architecture; and an <strong>AI
+                    Review Generator</strong> with authenticity prediction. Each project pushed me to connect machine
+                learning with practical, user-facing interfaces.
+            </p>
+            <p>
+                I am actively expanding my knowledge of <strong>Node.js, Express.js, MongoDB, Docker</strong>, and cloud
+                platforms. I thrive in collaborative environments, learn quickly, and bring genuine enthusiasm to every
+                problem I work on. I would welcome the opportunity to grow within your team while contributing to
+                impactful, real-world solutions.
+            </p>
+        </div>
+
+        <div class="skills-strip">
+            <span class="skill-tag">HTML / CSS / JS</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Scikit-learn</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">RESTful APIs</span>
+            <span class="skill-tag">Agile</span>
+        </div>
+
+        <div class="closing">
+            <div class="closing-words">
+                Thank you for your time and consideration.<br>
+                I look forward to the possibility of connecting with you.
+            </div>
+            <div class="sig">
+                Om Bhikadiya
+                <span>Full-Stack Developer</span>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
